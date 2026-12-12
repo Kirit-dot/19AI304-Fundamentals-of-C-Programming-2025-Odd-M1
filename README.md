@@ -4,7 +4,7 @@
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 
+# Date : 12/12/26
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -26,7 +26,25 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```
+#include <stdio.h>
+int main() {
+    int a=10;
+    float b=3.14;
+    char c='k';
+    char s[2];
+    s[0]='h';
+    s[1]='i';
+    printf("%d\n%f\n%c\n%s",a,b,c,s);
+    return 0;
+}
+```
 # Output:
+
+<img width="92" height="72" alt="image" src="https://github.com/user-attachments/assets/b94a2ec4-469a-47b9-a340-c5e0120c52d6" />
+<img width="32" height="22" alt="image" src="https://github.com/user-attachments/assets/9b749fdb-8ffb-45c5-b027-39a28ceef595" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +75,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```
+#include<stdio.h>
+#define PI 3.14
+int main(){
+    int days;
+    days=7;
+    printf("PI = %.2f",PI);
+    printf("\n%d",days);
+    return 0;
+}
+```
+
 # Output:
+<img width="110" height="56" alt="image" src="https://github.com/user-attachments/assets/95bbb732-1c07-48d8-bf42-d4a55c889083" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +113,22 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```
+#include <stdio.h>
+int main() {
+    int a=10;
+    float b=3.14;
+    char c='k';
+    char s[2];
+    s[0]='h';
+    s[1]='i';
+    printf("%d\n%f\n%c\n%s",a,b,c,s);
+    return 0;
+```
 # Output:
+<img width="92" height="72" alt="image" src="https://github.com/user-attachments/assets/b94a2ec4-469a-47b9-a340-c5e0120c52d6" />
+<img width="32" height="22" alt="image" src="https://github.com/user-attachments/assets/9b749fdb-8ffb-45c5-b027-39a28ceef595" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +167,38 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+#include<stdio.h>
+int main(){
+    int a,b;
+    a=10;
+    b=5;
+    printf("%d",a+b);
+    printf("\n%d",a-b);
+    printf("\n%d",a*b);
+    printf("\n%d",a/b);
+    printf("\n%d",a%b);
+    printf("\n%d",a&b);
+    printf("\n%d",a|b);
+    printf("\n%d",a^b);
+    printf("\n%d",a<<b);
+    printf("\n%d",a>>b);
+    return 0;
+}
+```
 # Output:
+```
+15
+5
+50
+2
+0
+0
+15
+15
+320
+0
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +243,29 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+#include<stdio.h>
+int main(){
+    char c;
+    scanf("%c",&c);
+    if(c>='0'&&c<='9')
+        printf("Digit");
+    else if((c>='A'&&c<='Z')||(c>='a'&&c<='z'))
+        if(c=='a'||c=='e'||c=='i'||c=='o'||c=='u')
+            printf("Vowel");
+        else
+            printf("Consonant");
+    else
+        printf("special character");
+    
+    return 0;
+}
+```
 # Output:
+```
+a
+Vowel
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
